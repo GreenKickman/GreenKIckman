@@ -13,12 +13,19 @@
       <b>Nickname:</b> <code>GreenKickman</code><br/>
       <b>Device:</b> Mobile<br/>
       <b>Hardest:</b> Eon<br/>
-      <b>Demons:</b> 89 | <b>Stars:</b> 2.674
+      <b>Demons:</b> 89 | <b>Stars:</b> 2,674<br/><br/>
+      <a href="https://youtube.com" target="_blank">
+        <img src="https://shields.io" alt="YouTube Green_Kickman" />
+      </a>
+      <a href="https://youtube.com" target="_blank">
+        <img src="https://shields.io" alt="YouTube Green_KickmanBrasil" />
+      </a>
     </td>
   </tr>
 </table>
 
 <img src="snake.svg" alt="Snake animation" width="100%" />
+
 
 
 
