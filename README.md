@@ -2,7 +2,7 @@
 
 <img src="nullscapes-banner-nullscapes.gif" alt="Banner" width="100%" />
 
-### 📱 Geometry Dash
+### Games
 
 <table>
   <tr>
@@ -13,7 +13,17 @@
       <b>Nickname:</b> <code>GreenKickman</code><br/>
       <b>Device:</b> Mobile<br/>
       <b>Hardest:</b> Eon<br/>
-      <b>Demons:</b> 89 | <b>Stars:</b> 2,674<br/><br/>
-</tr>
+      <b>Demons:</b> 89 | <b>Stars:</b> 2,674
+    </td>
+    <td>
+      <img src="jogo2.png" width="90" alt="Segundo Jogo" />
+    </td>
+    <td>
+      <b>Game:</b> Brawl Stars<br/>
+      <b>Nickname:</b> <code>GreenKickman</code><br/>
+      <b>Trophies:</b> 99064<br/>
+      <b>Ranked:</b> Legendary I
+    </td>
+  </tr>
 </table>
 <img src="snake.svg" alt="Snake animation" width="100%" />
