@@ -2,12 +2,17 @@
 
 <img src="nullscapes-banner-nullscapes.gif" alt="Banner" width="100%" />
 
+-  Meu ambiente de código atual:
+
+![VS Code](https://shields.io)
+![GitHub](https://shields.io)
+
 ### 📱 Geometry Dash (Mobile)
 
 <table>
   <tr>
     <td>
-      <img src="https://github.com/user-attachments/assets/8602abf8-9e70-4e88-adc9-d03ef03a1eda" width="90" alt="Cubo GreenKickman" />
+      <img src="https://github.com" width="90" alt="Cubo GreenKickman" />
     </td>
     <td>
       <b>Nick:</b> <code>GreenKickman</code><br/>
