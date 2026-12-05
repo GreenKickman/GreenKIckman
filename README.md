@@ -11,7 +11,7 @@
     </td>
     <td>
       <b>Nickname:</b> <code>GreenKickman</code><br/>
-      <b>Devise:</b> Mobile<br/>
+      <b>Device:</b> Mobile<br/>
       <b>Hardest:</b> Eon<br/>
       <b>Demons:</b> 89 | <b>Stars:</b> 2.674
     </td>
