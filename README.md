@@ -1,8 +1,8 @@
-# Olá! Bem-vindo ao meu perfil!
+# Hello! Welcome to my profile!
 
 <img src="nullscapes-banner-nullscapes.gif" alt="Banner" width="100%" />
 
-### 📱 Geometry Dash (Mobile)
+### 📱 Geometry Dash
 
 <table>
   <tr>
@@ -10,8 +10,8 @@
       <img src="https://github.com/user-attachments/assets/8602abf8-9e70-4e88-adc9-d03ef03a1eda" width="90" alt="Cubo GreenKickman" />
     </td>
     <td>
-      <b>Nick:</b> <code>GreenKickman</code><br/>
-      <b>Plataforma:</b> Mobile<br/>
+      <b>Nickname:</b> <code>GreenKickman</code><br/>
+      <b>Devise:</b> Mobile<br/>
       <b>Hardest:</b> Eon<br/>
       <b>Demons:</b> 89 | <b>Stars:</b> 2.674
     </td>
