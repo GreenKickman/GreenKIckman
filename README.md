@@ -13,6 +13,6 @@
       <b>Nickname:</b> <code>GreenKickman</code><br/>
       <b>Device:</b> Mobile<br/>
       <b>Hardest:</b> Eon<br/>
-      <b>Demons:</b> 89 | <b>Stars:</b> 2,674
+      <b>Demons:</b> 91 | <b>Stars:</b> 2,773
 </table>
 <img src="snake.svg" alt="Snake animation" width="100%" />
